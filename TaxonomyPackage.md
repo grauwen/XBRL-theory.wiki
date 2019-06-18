@@ -21,7 +21,7 @@ Axiom The file extension for a set of Taxonomy Packages will be the TAX file ext
 
 A TAX file example: The 2017 alpha banking Taxonomy, named BT11.tax
 
-![](todo)
+![TAX file overview](https://github.com/grauwen/XBRL-theory/blob/master/XBRL_BW_1.png)
 
 Note that the TAX file is an ordinary zip but has a specific name because it is a complete archive which contains all traversing of the XLInk and the orginal ZIP file provided by any governmental organizations.
 
