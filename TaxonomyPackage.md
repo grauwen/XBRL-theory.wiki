@@ -6,7 +6,9 @@ A Taxonomy is mostly a zip file provided by a Governmental organization <<fill i
 
 Can this be used immediately by any software implementation? The answer probably no.
 
-Axiom: The Taxonomy Packages standard is the starting point of any XBRL processor implementation.
+Axiom 1: 
+
+**The Taxonomy Packages standard is the starting point of any XBRL processor implementation.**
 
 All XBRL standards are published on: https://specifications.xbrl.org/ and one of the XBRL standards is about Taxonomy Packages. https://specifications.xbrl.org/work-product-index-taxonomy-packages-taxonomy-packages-1.0.html
 
