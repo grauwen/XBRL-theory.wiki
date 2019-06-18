@@ -14,7 +14,7 @@ All XBRL standards are published on: https://specifications.xbrl.org/ and one of
 
 For convenience XBRL taxonomies are typically distributed as ZIP files, with accompanying human-readable documentation describing which of the component files should be considered entry points. This specification defines a standard format and location for a manifest file that can be included in such ZIP files that allows compliant tools to identify the entry points automatically. 
 
-In principle all definitions of XBRL can be traversed by access the referenced URL's. But for most implementations this is not fast enough and often a production environment in not continuous connected to the internet. Also to preserve a state of certainty that all referenced files are accessable locally the concept of an TaxononomyPackage was created.
+In principle all definitions of XBRL can be traversed by access the referenced URL's. But for most implementations this is not fast enough and often a production environment is not continuous connected to the internet. Also to preserve a state of certainty that all referenced files are accessible locally the concept of an TaxononomyPackage was created.
 
 The specification also allows the inclusion of re-mappings, which provide public locations for the files within the package. This allows XBRL tools to treat the contents of the package as an offline copy of taxonomies published at an Internet location, without the need for additional configuration. 
 
