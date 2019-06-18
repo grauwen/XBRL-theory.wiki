@@ -26,9 +26,13 @@ A TAX file example: The 2017 alpha banking Taxonomy, named BT11.tax
 Note that the TAX file is an ordinary zip but has a specific name because it is a complete archive which contains all traversing of the XLInk and the orginal ZIP file provided by any governmental organizations.
 
 BT11.tax 
+
 |-BT_20160810_a.zip
+
 |-www.nltaxonomie.nl.zip
+
 |-www.xbrl.org.zip
+
 |- META-INF 
 
 Each of the zip files in the TAX file will contain the files which can be found at the URL of the given ZIP file name. 
@@ -41,12 +45,13 @@ Laws are structured in XML files named ReportingLaws.xml and taxonomyLaws.xml wh
 
 Reporting Laws (ReportingLaws.xml) are all the rules and options that can be set for instance level validation. Most are based on the FRIS and custom additions found in FRIS-NL or other extensions.
 
-<fris:options xmlns:fris="http://www.glomidco.com/xbrl/reporting-laws">
-	<fris:option rule="FRIS_ITEMS_OF_TUPLE_CANNOT_BE_IN_ROOT" value="true"/>
-	<fris:option rule="NL_FRIS_PRECISION_ATTR_DISALLOWED" value="true"/>
-	<fris:option rule="NL_FRIS_PERIOD_TIME_DISALLOWED" value="true"/>
-	<fris:option rule="NL_FRIS_PERIOD_FOREVER_DISALLOWED" value="true"/>
-</fris:options> 
+`<fris:options xmlns:fris="http://www.glomidco.com/xbrl/reporting-laws">`
+
+	`<fris:option rule="FRIS_ITEMS_OF_TUPLE_CANNOT_BE_IN_ROOT" value="true"/>`
+	`<fris:option rule="NL_FRIS_PRECISION_ATTR_DISALLOWED" value="true"/>`
+	`<fris:option rule="NL_FRIS_PERIOD_TIME_DISALLOWED" value="true"/>`
+	`<fris:option rule="NL_FRIS_PERIOD_FOREVER_DISALLOWED" value="true"/>`
+`</fris:options> `
 
 Note that value="" means that a value has not been set, which does not imply a true or false set, just that it will be ignored
 
