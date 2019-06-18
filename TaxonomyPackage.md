@@ -37,7 +37,7 @@ Note that the TAX file is an ordinary zip but has a specific name because it is 
     |- META-INF
 
 Each of the zip files in the TAX file will contain the files which can be found at the URL of the given ZIP file name. 
- 
+ ![TackonomyPackage inside](https://github.com/grauwen/XBRL-theory/blob/master/XBRL_BW_2.png)
 Enterprise Reporting (ER) has added a META-INF at root level to add additional information on laws.
 
 Axiom 3: 
