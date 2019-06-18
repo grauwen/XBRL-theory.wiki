@@ -35,7 +35,9 @@ Each of the zip files in the TAX file will contain the files which can be found 
  
 Enterprise Reporting (ER) has added a META-INF at root level to add additional information on laws.
 
-Axiom: Laws are an non official extension (made by ER) to the XBRL taxonomy Package standard to structure the requirements on rules and reference architectures. 
+Axiom 2: 
+
+**Laws are an non official extension (made by EenterpriseReporting) to the XBRL taxonomy Package standard to structure the requirements on rules and reference architectures.** 
 
 Laws are structured in XML files named ReportingLaws.xml and taxonomyLaws.xml which is put in the META-INF directory in the root of the TAX file. Laws are a way to add rules on for example: FRIS, FRIS-NL, NTA and more additions to the XBRL standard for which there did not exist a method to store the information in the TAX file, whilst machine readable solutions require to have these additional requirements stored.
 
