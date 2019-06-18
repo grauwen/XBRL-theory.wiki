@@ -44,9 +44,9 @@ Axiom 3:
 
 **Laws are an non official extension (made by EenterpriseReporting) to the XBRL taxonomy Package standard to structure the requirements on rules and reference architectures.** 
 
-Laws are structured in XML files named ReportingLaws.xml and taxonomyLaws.xml which is put in the META-INF directory in the root of the TAX file. Laws are a way to add rules on for example: FRIS, FRIS-NL, NTA and more additions to the XBRL standard for which there did not exist a method to store the information in the TAX file, whilst machine readable solutions require to have these additional requirements stored.
+Laws are structured in XML files named **ReportingLaws.xml** and **TaxonomyLaws.xml** which is put in the META-INF directory in the root of the TAX file. Laws are a way to add rules on for example: FRIS, FRIS-NL, NTA and more additions to the XBRL standard for which there did not exist a method to store the information in the TAX file, whilst machine readable solutions require to have these additional requirements stored.
 
-Reporting Laws (ReportingLaws.xml) are all the rules and options that can be set for instance level validation. Most are based on the FRIS and custom additions found in FRIS-NL or other extensions.
+Reporting Laws (**ReportingLaws.xml**) are all the rules and options that can be set for instance level validation. Most are based on the FRIS and custom additions found in FRIS-NL or other extensions.
 
     <fris:options xmlns:fris="http://www.glomidco.com/xbrl/reporting-laws">
         <fris:option rule="FRIS_ITEMS_OF_TUPLE_CANNOT_BE_IN_ROOT" value="true"/>
@@ -58,19 +58,19 @@ Reporting Laws (ReportingLaws.xml) are all the rules and options that can be set
 
 Note that value="" means that a value has not been set, which does not imply a true or false set, just that it will be ignored
 
-Taxonomy Laws(TaxonomyLaws.xml) are all the rules and options that can be set for taxonomy validation. Most are based on the FRTA and custom additions found in FRTA-NL or other extensions.
+Taxonomy Laws(**TaxonomyLaws.xml**) are all the rules and options that can be set for taxonomy validation. Most are based on the FRTA and custom additions found in FRTA-NL or other extensions.
 
 In the TAX file there is a Taxonomy Package for example the often present www.xbrl.org.zip which contains the following directories:
 
-www.xbrl.org
-|-META-INF
-|-2003
-|-2005
-|-2010
-|-2014
-|-dtr
-|-lrr
-|-PWD
+    www.xbrl.org
+    |-META-INF
+    |-2003
+    |-2005
+    |-2010
+    |-2014
+    |-dtr
+    |-lrr
+    |-PWD
 
 All the above directories contain the XLink referenced files which has been traversed and saved in the www.xbrl.org.zip package.
 
@@ -78,11 +78,11 @@ More interesting is to see the Catalog.xml and the taxonomypackage.xml in the ME
 
 A Taxonomy Package can provide remapping’s that allow one URL to be substituted for another during URL resolution. The typical usage for this is to allow a public, absolute URL (typically using the "http" scheme [URI]) to be resolved to a file within a Taxonomy Package. This allows processors to use copies of published taxonomies provided by a Taxonomy Package, rather than retrieving the taxonomy files from the Internet.
 
-Catalog.xml contains
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<er:catalog xmlns:er="urn:oasis:names:tc:entity:xmlns:xml:catalog">
-	<er:rewriteURI rewritePrefix="www.xbrl.org" uriStartString="http://www.xbrl.org"/>
-</er:catalog>
+Catalog.xml contains:
+    <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+    <er:catalog xmlns:er="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+        <er:rewriteURI rewritePrefix="www.xbrl.org" uriStartString="http://www.xbrl.org"/>
+    </er:catalog>
 
 Remappings are specified by the inclusion of the optional catalog.xml file within the META-INF directory of a Taxonomy Package, conforming to a restricted subset of the XML Catalog specification
 
