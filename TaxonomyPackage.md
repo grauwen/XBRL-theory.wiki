@@ -2,7 +2,7 @@
 
 Any XBRL processor should start by reading a single Taxonomy.
 
-A Taxonomy is mostly a zip file provided by a Governmental organization <<fill in name of requesting parties as used in XBRL Europe>>, for instance the Dutch Taxomomy from www.sbr-nl.nl.
+A Taxonomy is mostly a zip file provided by a Governmental organization, for instance the Dutch Taxomomy from www.sbr-nl.nl.
 
 Can this be used immediately by any software implementation? The answer probably no.
 
@@ -14,10 +14,15 @@ All XBRL standards are published on: https://specifications.xbrl.org/ and one of
 
 For convenience XBRL taxonomies are typically distributed as ZIP files, with accompanying human-readable documentation describing which of the component files should be considered entry points. This specification defines a standard format and location for a manifest file that can be included in such ZIP files that allows compliant tools to identify the entry points automatically. 
 
+In principle all definitions of XBRL can be traversed by access the referenced URL's. But for most implementations this is not fast enough and often a production environment in not continuous connected to the internet. Also to preserve a state of certainty that all referenced files are accessable locally the concept of an TaxononomyPackage was created.
+
 The specification also allows the inclusion of re-mappings, which provide public locations for the files within the package. This allows XBRL tools to treat the contents of the package as an offline copy of taxonomies published at an Internet location, without the need for additional configuration. 
 
 There is no official XBRL standard for a file extension for a single set of all Taxonomy Packages.
-Axiom The file extension for a set of Taxonomy Packages will be the TAX file extension
+
+Axiom 2:
+
+**The file extension for a set of Taxonomy Packages will be the TAX file extension (.TAX)**
 
 A TAX file example: The 2017 alpha banking Taxonomy, named BT11.tax
 
@@ -35,7 +40,7 @@ Each of the zip files in the TAX file will contain the files which can be found 
  
 Enterprise Reporting (ER) has added a META-INF at root level to add additional information on laws.
 
-Axiom 2: 
+Axiom 3: 
 
 **Laws are an non official extension (made by EenterpriseReporting) to the XBRL taxonomy Package standard to structure the requirements on rules and reference architectures.** 
 
